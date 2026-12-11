@@ -12,3 +12,5 @@ rustflags = [
 
 [build]
 target = "thumbv7em-none-eabihf"
+
+#bl;a blasds a
